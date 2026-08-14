@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "wmdetect"
+version = "0.1.0"
+description = "Detect statistical green-list text watermarks (a transparency tool)."
+readme = "README.md"
+requires-python = ">=3.8"
+license = { text = "MIT" }
+keywords = ["watermark", "llm", "detection", "provenance", "transparency", "c2pa"]
+dependencies = []
+
+[project.optional-dependencies]
+test = ["pytest>=7.0"]
+
+[project.scripts]
+wmdetect = "wmdetect.cli:main"
+
+[tool.setuptools]
+packages = ["wmdetect"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
